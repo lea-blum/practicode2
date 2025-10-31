@@ -1,0 +1,48 @@
+## קבצים ותיקיות של Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## קבצים זמניים
+*.log
+*.tmp
+*.bak
+*.swp
+
+## קבצי קומפילציה
+bin/
+obj/
+[Bb]uild/
+[Bb]uild[Ll]og.*
+
+## קבצי NuGet
+*.nupkg
+*.snupkg
+packages/
+*.nuspec
+
+## קבצי תצורה אישיים
+*.psess
+*.vsp
+*.vspscc
+*.vssscc
+
+## קבצי קונפיגורציה של IDE
+*.dbmdl
+*.dbproj.schemaview
+*.pdb
+
+## קבצי מערכת
+Thumbs.db
+Desktop.ini
+
+## קבצי Web
+node_modules/
+bower_components/
+wwwroot/
+
+## קבצי Git
+*.orig
+*.rej
